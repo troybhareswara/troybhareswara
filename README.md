@@ -11,19 +11,18 @@ Open to **internships**, **junior developer roles**, and **freelance work**.
 ## Selected Work
 
 ### PasarAset
-An asset catalog platform for a private seller in Bali covering property for sale and rent, vehicles, and other assets. Built so visitors can filter listings, compare options on mobile, and reach the owner on WhatsApp with the listing code pre-filled.
+A bilingual (ID/EN) asset catalog platform for a private seller in Bali covering properties, cars, motorcycles, and other assets. Visitors can filter listings using category-specific criteria, view photo/video galleries and Google Maps locations, and contact the owner or admin directly on WhatsApp with the listing code automatically included.
 
-- **Scope:** End-to-end development including public catalog, admin dashboard, and deployment
-- **Key Features:** Bilingual support (ID/EN), per-listing video uploads, Google Maps location embeds, and multi-contact WhatsApp routing
+- **Scope:** End-to-end development from database design and Filament admin panel to frontend catalog and deployment
+- **Key Features:** ID/EN localization, dynamic per-category filters, photo lightbox & video playback, embedded Google Maps for properties, and multi-contact WhatsApp routing
 - **Stack:** Laravel, Filament, MySQL, Blade, Vite (deployed on Hostinger)
-- **Links:** [Live Site](https://pasar.bhareswara.site) · [Source Code](https://github.com/troybhareswara/pasaraset-development)
 
 ### Elite Operates Bali
-A production website for a villa management company operating across Umalas, Canggu, and Uluwatu.
+A multi-role web platform for a villa management company operating across Umalas, Canggu, and Uluwatu, combining a public landing page with internal operations and client reporting portals.
 
 - **Scope:** Freelance developer responsible for database architecture, backend, frontend, and deployment
+- **Key Features:** Public company landing page, staff portal for managing and monitoring operated properties, and client accounts with detailed property progress and performance reports
 - **Stack:** Laravel, Blade, MySQL
-- **Link:** [Live Site](https://eliteoperates.com)
 
 ---
 
@@ -48,3 +47,4 @@ A production website for a villa management company operating across Umalas, Can
 ## Contact
 
 - **Email:** [troybhareswara@gmail.com](mailto:troybhareswara@gmail.com)
+- **LinkedIn:** [linkedin.com/in/troybhareswara](https://linkedin.com/in/troybhareswara)
