@@ -1,6 +1,6 @@
 # Gede Troy Wiswama Bhareswara
 
-**Web Developer · Bali, Indonesia** · [bhareswara.site](https://bhareswara.site)
+**Software Engineer & Full Stack Web Developer · Bali, Indonesia** · [bhareswara.site](https://bhareswara.site)
 
 I build full-stack web applications using **Laravel**, **React**, and **Next.js**, handling the process from UI/UX design and database architecture through deployment. I am currently studying Information Technology at Universitas Pendidikan Nasional (Undiknas) in Denpasar while taking on freelance web projects for local businesses.
 
